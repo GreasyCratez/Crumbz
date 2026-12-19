@@ -1,5 +1,7 @@
 # Crumbz
 
+![Crumbz](docs/screenshots/crumbz.png)
+
 An 8-bit converter box for Akai MPC standalones, by GreasyCratez. Modelled on the OTO Machines Biscuit: audio is driven
 into a diode clipper, turned into eight bits at a clock you can drag down to 250 Hz, taken apart bit by bit, turned back
 into sound and run through a resonant filter. All DSP and artwork is our own; no code, samples or graphics from the
