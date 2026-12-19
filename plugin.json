@@ -1,0 +1,47 @@
+{
+  "name": "Crumbz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Crmb",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "CRUMBZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Drive"
+    },
+    {
+      "parameter": 4,
+      "label": "Clock"
+    },
+    {
+      "parameter": 2,
+      "label": "Naked"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 5,
+      "label": "Freq"
+    },
+    {
+      "parameter": 6,
+      "label": "Q"
+    },
+    {
+      "parameter": 17,
+      "label": "Bit Set"
+    }
+  ],
+  "file32": "VST/crumbz-arm32.so",
+  "file64": "VST/crumbz-arm64.so",
+  "description": "An 8-bit box: drive into a diode clipper and an 8-bit converter whose clock runs from 30 kHz down to 250 Hz, eight switches that mute or flip each bit, and an analog-style multimode filter. Its Brain adds eight wave shapers (octaves, fuzz, pitch-tracking saw and square), an 8-bit delay, an 8-bit pitch shifter, an eight-step filter sequencer locked to the MPC's tempo, vibrato, an envelope filter and a tube, any of them at once. 33 programs and a BENT page of circuit bends.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

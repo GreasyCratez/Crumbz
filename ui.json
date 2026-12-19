@@ -1,0 +1,9 @@
+{
+  "kit": "mpc-red",
+  "pages": [
+    { "name": "BITS", "controls": [
+      { "param": "Drive", "widget": "knob" }, { "param": "Clock", "widget": "knob" },
+      { "param": "Naked", "widget": "knob" }, { "param": "Dressed", "widget": "knob" } ] }
+  ],
+  "style": { "background": "ff1c1c1e", "accent": "ffe8d0a4", "text": "ffffffff", "muted": "ff8a8680" }
+}
